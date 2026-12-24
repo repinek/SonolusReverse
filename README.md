@@ -48,6 +48,8 @@ See our [TODO](TODO.md). To contribute, see [Contributing](#contributing)
 Got ideas? Want to add localization? Found a bug? Pull requests and issues are welcome!  
 Please read our [Contributing Guide](CONTRIBUTING.md)
 
+I added [AGENTS.md](AGENTS.md) for contributors who use AI coding tools. However, I do most of the work on this mod by hand.
+
 ## Contact Me
 
 My contacts are on my GitHub Profile - [@repinek](https://github.com/repinek/)

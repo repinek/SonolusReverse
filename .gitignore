@@ -15,9 +15,6 @@ dist
 # Local build counter
 .build-counter
 
-# Agents
-AGENTS.md
-
 # Temp
 temp
 

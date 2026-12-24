@@ -10,6 +10,7 @@ Thank you for your interest in this project! We welcome any contributions, such 
 - [Developing](#developing)
 - [Scripts](#available-npm-scripts)
 - [Project Structure](#project-structure)
+- [Hook note](#hook-note)
 - [Pull Request Process](#pull-request-process)
 
 ## Prerequisites
@@ -229,6 +230,12 @@ SonolusReverse/
 ├── version.json                        # Script parses this file
 └── webpack.config.mts                  # Webpack Configuration
 ```
+
+## Hook note
+
+Use `@ts-ignore` if you override a method implementation and specify types for any of its parameters, you now must tell the TypeScript compiler to stop complaining.
+
+_from https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki/Changelog#v090_
 
 ## Pull Request Process
 
