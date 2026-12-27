@@ -197,6 +197,7 @@ SonolusReverse/
 │   │   ├── i18n                        # Internationalization system
 │   │   │   ├── localization            # JSON Translations Files
 │   │   │   │   ├── en.json
+│   │   │   │   ├── id.json
 │   │   │   │   ├── ru.json
 │   │   │   │   └── vi.json
 │   │   │   └── I18n.ts

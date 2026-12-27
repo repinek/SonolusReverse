@@ -2,6 +2,7 @@ import { AssemblyHelper } from "../../engine/AssemblyHelper";
 import { Ref } from "../../sonolus/wrappers/reactivity/Ref";
 import { Logger } from "../../utils/Logger";
 import en from "./localization/en.json";
+import id from "./localization/id.json";
 import ru from "./localization/ru.json";
 import vi from "./localization/vi.json";
 
@@ -12,6 +13,7 @@ import vi from "./localization/vi.json";
 
 const TRANSLATIONS: Record<string, unknown> = {
     en: en,
+    id: id,
     ru: ru,
     vi: vi
 };

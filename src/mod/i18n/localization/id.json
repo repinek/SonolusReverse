@@ -1,0 +1,46 @@
+{
+    "ui": {
+        "title": "SonolusReverse v{0}",
+        "title_dev": "SonolusReverse v{0} (build {1}) - {2} ({3})",
+        "popup": {
+            "ok": "OK"
+        },
+        "version_check": {
+            "title": "Matikan Cek Versi Aplikasi",
+            "description": "Mematikan cek kompatibilitas aplikasi saat terhubung ke kustom server.\n\nBisa menimbulkan masalah, misalnya replay gagal diunggah ke kustom server."
+        },
+        "bgm": {
+            "title": "BGM Menu",
+            "description": "Ganti musik latar di menu.",
+            "import_button": "Impor",
+            "default": "Default",
+            "popup": {
+                "success": "BGM berhasil dimuat!",
+                "reset": "BGM menu dikembalikan ke default!"
+            }
+        },
+        "uwuify": {
+            "title": "UwUify",
+            "description": "Pilih level UwUify.\n\nDiadaptasi dari Untitled charts, bisa menimbulkan masalah",
+            "options": {
+                "off": "Mati",
+                "owo": "Sedikit",
+                "uwu": "Banyak",
+                "uvu": "Ekstrem",
+                "max": "Maksimal"
+            }
+        },
+        "about": {
+            "title": "Tentang SonolusReverse",
+            "description": "SonolusReverse - Mod Sonolus gratis dan open source. Cek GitHub kami dan kasih bintang kalau kamu suka!\n\nv{0} - {1} ({2})\nVersi Sonolus: {3}",
+            "update_button": "Cek Pembaruan",
+            "discord_button": "Discord",
+            "github_button": "GitHub",
+            "popup": {
+                "checking": "Mengecek pembaruan...",
+                "update_available": "Versi baru tersedia.",
+                "up_to_date": "Kamu sudah pakai versi terbaru."
+            }
+        }
+    }
+}
